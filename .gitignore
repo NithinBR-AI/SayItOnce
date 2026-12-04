@@ -32,3 +32,4 @@ backend/migrations/versions/*.pyc
 .vscode/
 .idea/
 *.swp
+.qodo/
